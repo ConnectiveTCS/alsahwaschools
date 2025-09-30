@@ -26,6 +26,7 @@ class DatabaseSeeder extends Seeder
             'email' => 'admin@acewebdesign.co.za',
             'password' => bcrypt('password'), // password
         ]);
+        User::factory()->count(80)->create();
 
     }
 }
