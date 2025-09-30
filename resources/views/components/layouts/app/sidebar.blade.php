@@ -1,19 +1,21 @@
             <aside :class="{ 'w-full md:w-64': sidebarOpen, 'w-0 md:w-16 hidden md:block': !sidebarOpen }"
-                class="bg-sidebar text-sidebar-foreground border-r border-gray-200 dark:border-gray-700 sidebar-transition overflow-hidden">
+                class="bg-sidebar text-sidebar-foreground sidebar-transition overflow-hidden border-r border-gray-200 dark:border-gray-700">
                 <!-- Sidebar Content -->
-                <div class="h-full flex flex-col">
+                <div class="flex h-full flex-col">
                     <!-- Sidebar Menu -->
-                    <nav class="flex-1 overflow-y-auto custom-scrollbar py-4">
+                    <nav class="custom-scrollbar flex-1 overflow-y-auto py-4">
                         <ul class="space-y-1 px-2">
                             <!-- Dashboard -->
                             <x-layouts.sidebar-link href="{{ route('dashboard') }}" icon='fas-house'
                                 :active="request()->routeIs('dashboard*')">Dashboard</x-layouts.sidebar-link>
 
                             <!-- Example two level -->
-                            <x-layouts.sidebar-two-level-link-parent title="Example two level" icon="fas-house"
+                            <x-layouts.sidebar-two-level-link-parent title="Role Manager" icon="fas-flag"
                                 :active="request()->routeIs('two-level*')">
-                                <x-layouts.sidebar-two-level-link href="#" icon='fas-house'
-                                    :active="request()->routeIs('two-level*')">Child</x-layouts.sidebar-two-level-link>
+                                <x-layouts.sidebar-two-level-link href="{{ route('roles.index') }}" icon='fas-cog'
+                                    :active="request()->routeIs('two-level*')">Roles</x-layouts.sidebar-two-level-link>
+                                <x-layouts.sidebar-two-level-link href="#" icon='fas-check'
+                                    :active="request()->routeIs('two-level*')">Permissions</x-layouts.sidebar-two-level-link>
                             </x-layouts.sidebar-two-level-link-parent>
 
                             <!-- Example three level -->

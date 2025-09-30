@@ -16,6 +16,16 @@
     --sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
     --sidebar-border: hsl(var(--sidebar-border));
     --sidebar-ring: hsl(var(--sidebar-ring));
+    /* #111827 */
+    --color-ink: hsl(220 15% 15%) /* #111827 */;
+    /* #1C9BEF */
+    --color-cerulean: hsl(204 86% 53%) /* #1C9BEF */;
+    /* #29B48A */
+    --color-leaf: hsl(174 86% 53%) /* #29B48A */;
+    /* #F6F7F9 */
+    --color-porcelain: hsl(210 60% 98%) /* #F6F7F9 */;
+    /* #111827 */
+    --color-one: hsl(220 15% 15%) /* #111827 */;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));

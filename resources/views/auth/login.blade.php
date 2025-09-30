@@ -24,7 +24,7 @@
                             <a href="{{ route('password.request') }}"
                                 class="text-xs text-blue-600 dark:text-blue-400 hover:underline">{{ __('Forgot password?') }}</a>
                         @endif
-                        <x-forms.checkbox label="Remember me" name="remember" />
+                        <x-forms.checkbox label="Remember me" name="remember" class=""/>
                     </div>
                 </div>
 
