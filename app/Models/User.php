@@ -66,4 +66,36 @@ class User extends Authenticatable
     {
         return $this->belongsToMany(Role::class, 'role_users');
     }
+
+    /**
+     * Get the school parent record for this user.
+     */
+    public function schoolParent()
+    {
+        return $this->hasOne(SchoolParent::class);
+    }
+
+    /**
+     * Get the student record for this user.
+     */
+    public function student()
+    {
+        return $this->hasOne(Student::class);
+    }
+
+    /**
+     * Get the teacher record for this user.
+     */
+    public function teacher()
+    {
+        return $this->hasOne(Teacher::class);
+    }
+
+    /**
+     * Get the personal info for this user.
+     */
+    public function personalInfo()
+    {
+        return $this->hasOne(PersonalInfo::class);
+    }
 }
